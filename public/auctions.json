@@ -1,52 +1,66 @@
 [
     {
       "id": 1,
-      "name": "Vintage Leica M3 Camera",
-      "image": "https://i.ibb.co.com/d0RsCZnx/Bid1-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "Vintage Leica M3 Camera",
+      "description": "A classic 35mm film camera from the 1950s, highly collectible and renowned for its quality.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount": 12,
+      "image": "https://i.ibb.co.com/d0RsCZnx/Bid1-min.png"
     },
     {
       "id": 2,
-      "name": "1965 Gibson SG Standard Electric Guitar",
-      "image": "https://i.ibb.co.com/Ngv3xHSs/Bid2-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "1965 Gibson SG Standard Electric Guitar",
+      "description": "A vintage Gibson SG with original parts and a deep rock music legacy.",
+      "currentBidPrice": "$3,200",
+      "timeLeft": "1 Day left",
+      "bidsCount": 8,
+      "image": "https://i.ibb.co.com/Ngv3xHSs/Bid2-min.png"
     },
     {
       "id": 3,
-      "name": "Original Apple Macintosh 128K (1984)",
-      "image": "https://i.ibb.co.com/4wvQpCZf/Bid3-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "Original Apple Macintosh 128K (1984)",
+      "description": "The first Macintosh computer by Apple, in working condition with original packaging.",
+      "currentBidPrice": "$4,500",
+      "timeLeft": "3 Days left",
+      "bidsCount": 15,
+      "image": "https://i.ibb.co.com/4wvQpCZf/Bid3-min.png"
     },
     {
       "id": 4,
-      "name": "Rolex Submariner 16610",
-      "image": "https://i.ibb.co.com/rGwygMnr/Bid4-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "Rolex Submariner 16610",
+      "description": "A luxury Swiss watch known for its style and durability, with stainless steel casing.",
+      "currentBidPrice": "$7,800",
+      "timeLeft": "5 Hours left",
+      "bidsCount": 21,
+      "image": "https://i.ibb.co.com/rGwygMnr/Bid4-min.png"
     },
     {
       "id": 5,
-      "name": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
-      "image": "https://i.ibb.co.com/KxTQrgVH/Bid6-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "A rare first edition print of the iconic American novel, published in 1925.",
+      "currentBidPrice": "$6,500",
+      "timeLeft": "4 Days left",
+      "bidsCount": 5,
+      "image": "https://i.ibb.co.com/KxTQrgVH/Bid6-min.png"
     },
     {
       "id": 6,
-      "name": "Mid-Century Modern Eames Lounge Chair",
-      "image": "https://i.ibb.co.com/5hfhdMb8/Bid5-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "description": "An iconic lounge chair and ottoman set designed by Charles and Ray Eames in the 1950s.",
+      "currentBidPrice": "$3,900",
+      "timeLeft": "6 Hours left",
+      "bidsCount": 11,
+      "image": "https://i.ibb.co.com/5hfhdMb8/Bid5-min.png"
     },
     {
       "id": 7,
-      "name": "Banksy Original Screen Print",
-      "image": "https://i.ibb.co.com/J9X13NQ/Bid7-min.png",
-      "currentBid": "$2,850",
-      "timeLeft": "2 Days left"
+      "title": "Banksy Original Screen Print",
+      "description": "A rare and authenticated screen print by the elusive street artist Banksy.",
+      "currentBidPrice": "$10,000",
+      "timeLeft": "12 Hours left",
+      "bidsCount": 18,
+      "image": "https://i.ibb.co.com/J9X13NQ/Bid7-min.png"
     }
   ]
   
