@@ -28,8 +28,8 @@ const Navbar = () => {
                 <div>
                 
 <div className="avatar">
-  <div className="w-10 rounded-full">
-    <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+  <div className="w-10 rounded-full bg-[#EBF0F5]">
+    <img src="https://i.ibb.co.com/1fHtcJPP/photo-2025-04-10-00-33-07-removebg-preview.png" />
   </div>
 </div>
                 </div>
