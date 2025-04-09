@@ -65,8 +65,10 @@ function App() {
       <Cover></Cover>
       
       <div>
-      <ToastContainer position="top-center" autoClose={1500} />
+      <ToastContainer position="top-right" autoClose={1500} />
     </div>
+    
+
     
       
 
