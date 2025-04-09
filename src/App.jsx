@@ -11,10 +11,41 @@ import { FaRegHeart } from 'react-icons/fa';
 function App() {
 
   const [favorite,setFavorite] = useState([]);
+  const [totalPrice,setTotalPrice] = useState(0);
 
   const handleItem = (item) =>{
     setFavorite([...favorite,item]);
   }
+
+  
+  const handleTotalPrice = ({ currentBidPrice}) => {
+    
+    const numericPrice = Number(currentBidPrice.replace(/[^0-9.-]+/g, ''));
+  
+    if (!isNaN(numericPrice)) {
+      const updatedTotal = totalPrice + numericPrice;
+      setTotalPrice(updatedTotal);
+    }
+    
+  }
+  const handleClickRemoveFav=({id,currentBidPrice})=>{
+    handleRemoveFavorite(id,currentBidPrice);
+  }
+
+  const handleRemoveFavorite=(id,currentBidPrice)=>{
+    const remainingFavorite = favorite.filter((item)=>item.id !==id);
+      setFavorite(remainingFavorite);
+
+      const numericPrice = Number(currentBidPrice.replace(/[^0-9.-]+/g, ''));
+  
+    if (!isNaN(numericPrice)) {
+      const updatedTotal = totalPrice - numericPrice;
+      setTotalPrice(updatedTotal);
+    }
+    
+  }
+
+  
 
 
   return (
@@ -34,31 +65,36 @@ function App() {
       
         <div className="left-container w-[80%] bg-white p-5
          rounded-lg">
-        <Auctions handleItem={handleItem}></Auctions>
+        <Auctions handleItem={handleItem} handleTotalPrice={handleTotalPrice}></Auctions>
       
         </div>
         <div className="right-container w-[20%] bg-white p-5 rounded-lg self-start">
             <div className="flex items-center gap-2 mb-4 font-semibold text-lg justify-center">
                     <FaRegHeart /> Favorite Items
                   </div>
-                  <hr className="border-t border-gray-300 mb-6 w-full" />
+                  <hr className="border-t border-gray-300 mb-2 w-full" />
             
-                  <div className="text-gray-500 mb-8 text-center">
+                  {
+                    favorite.length === 0 ? (
+                      <div className="text-gray-500 mb-8 text-center">
                     <p className="font-medium">No favorites yet</p>
                     <p className="text-sm">Click the heart icon on any item to add it to your favorites</p>
                   </div>
+                    ):(
 
 
                     <div>
                       {
-                        favorite.map((item)=><Favourite item={item}></Favourite>)
+                        favorite.map((item,index)=><Favourite key={index} item={item} index={index} handleClickRemoveFav={handleClickRemoveFav}></Favourite>)
                       }
                     </div>
+                    )
+                  }
 
             
                   <div className="border-t pt-4 flex justify-between items-center border-gray-300 font-semibold">
                     <span>Total bids Amount</span>
-                    <span className="text-xl">$0</span>
+                    <span className="text-xl">${totalPrice}</span>
                   </div>
         </div>
       </div>

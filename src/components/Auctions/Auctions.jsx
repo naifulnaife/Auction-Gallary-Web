@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import Auction from '../Auction/Auction';
 
-const Auctions = ({handleItem}) => {
+const Auctions = ({handleItem,handleTotalPrice}) => {
     const [auctions,setAuctions] = useState([]);
 
     useEffect(()=>{
@@ -28,7 +28,7 @@ const Auctions = ({handleItem}) => {
           <tbody>
                 {
                     auctions.map((auction)=>(
-                    <Auction key={auction.id} auction={auction} handleItem={handleItem}></Auction>))
+                    <Auction key={auction.id} auction={auction} handleItem={handleItem} handleTotalPrice={handleTotalPrice}></Auction>))
                 }
                 </tbody>
                 </table>

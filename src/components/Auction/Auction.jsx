@@ -1,7 +1,13 @@
-import React from 'react';
-import { FaRegHeart } from 'react-icons/fa';
+import React, { useState } from 'react';
+import { FaRegHeart,FaHeart } from 'react-icons/fa';
 
-const Auction = ({auction,handleItem}) => {
+const Auction = ({auction,handleItem,handleTotalPrice}) => {
+  const [isFavorite, setIsFavorite] = useState(false);
+  const handleBoth = (auction) => {
+    handleItem(auction);
+    handleTotalPrice(auction);
+    setIsFavorite(true);
+  };
     return (
         
             
@@ -13,9 +19,18 @@ const Auction = ({auction,handleItem}) => {
       <td className="px-20 text-center">{auction.currentBidPrice}</td>
       <td className="px-20 text-center">{auction.timeLeft}</td>
       <td className="px-20 text-center">
-        <button onClick={()=>handleItem(auction)} className="hover:text-red-500 transition">
-          <FaRegHeart size={18} />
-        </button>
+        
+         <button
+          onClick={() => handleBoth(auction)}
+          className={`transition ${isFavorite ? 'cursor-not-allowed text-gray-400' : 'cursor-pointer'}`}
+          disabled={isFavorite}
+        >
+          {isFavorite ? ( 
+            <FaHeart size={18} className="text-red-500" />  
+          ) : (
+            <FaRegHeart size={18} className="text-gray-500" /> 
+          )}
+        </button> 
       </td>
     </tr>
 
