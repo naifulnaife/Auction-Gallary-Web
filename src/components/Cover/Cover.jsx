@@ -6,8 +6,8 @@ const Cover = () => {
     return (
         
         <div
-            className="h-[700px] w-full bg-cover bg-center"
-            style={{ backgroundImage: 'url(https://i.ibb.co.com/nML3DGFg/Banner-min.jpg)',backgroundSize: '120%',transform: 'rotateY(180deg)' }}
+            className="relative h-[730px] w-full bg-cover bg-right"
+            style={{ backgroundImage: 'url(https://i.ibb.co.com/nML3DGFg/Banner-min.jpg)',backgroundSize: '140%',transform: 'rotateY(180deg)' }}
         >
             <div style={{transform: 'rotateY(180deg)'}}>
             <div className=' text-white pl-20 space-y-5'>
