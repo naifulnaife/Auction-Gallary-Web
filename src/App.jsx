@@ -19,7 +19,7 @@ function App() {
   const handleItem = (item) =>{
     setFavorite([...favorite,item]);
     setFavoriteIds([...favoriteIds, item.id]);
-    toast.success(`${item.title} added to favorites! ❤️`);
+    toast.success(`Item Added to your Favorite Lists`);
   }
 
   
@@ -38,7 +38,7 @@ function App() {
     
   }
 
-  const handleRemoveFavorite=(id,currentBidPrice,title)=>{
+  const handleRemoveFavorite=(id,currentBidPrice)=>{
     const remainingFavorite = favorite.filter((item)=>item.id !==id);
       setFavorite(remainingFavorite);
       
@@ -51,7 +51,7 @@ function App() {
       const updatedTotal = totalPrice - numericPrice;
       setTotalPrice(updatedTotal);
     }
-    toast.info(`${title} removed from favorites ❌`);
+    toast.info(`Item Removed From Favorites!`);
 
     
   }
@@ -71,20 +71,20 @@ function App() {
 
     
 
-      <div className='pl-20 pt-30 bg-[#EBF0F580]'>
-            <h1 className='text-2xl py-2'>Active Auctions</h1>
+      <div className='pl-20 pt-30 bg-[#EBF0F5]'>
+            <h1 className='text-2xl py-2 text-[#0E2954] font-medium'>Active Auctions</h1>
             <p>Discover and bid on extraordinary items</p>
         </div>
 
-      <div className='container pl-20 pr-20 pt-5 pb-20 flex gap-5 bg-[#EBF0F580] max-w-full items-start'>
+      <div className='container pl-20 pr-20 pt-5 pb-20 flex gap-5 bg-[#EBF0F5] max-w-full items-start'>
       
-        <div className="left-container w-[80%] bg-white p-5
+        <div className="left-container w-[75%] bg-white p-5
          rounded-lg">
         <Auctions handleItem={handleItem} handleTotalPrice={handleTotalPrice} favoriteIds={favoriteIds}></Auctions>
       
         </div>
-        <div className="right-container w-[20%] bg-white p-5 rounded-lg self-start">
-            <div className="flex items-center gap-2 mb-4 font-semibold text-lg justify-center">
+        <div className="right-container w-[25%] bg-white p-5 rounded-lg self-start">
+            <div className="flex items-center gap-2 mb-4 text-2xl font-medium justify-center text-[#0E2954]">
                     <FaRegHeart /> Favorite Items
                   </div>
                   <hr className="border-t border-gray-300 mb-2 w-full" />
@@ -92,7 +92,7 @@ function App() {
                   {
                     favorite.length === 0 ? (
                       <div className="text-gray-500 mb-8 text-center">
-                    <p className="font-medium">No favorites yet</p>
+                    <p className="text-black text-lg py-2">No favorites yet</p>
                     <p className="text-sm">Click the heart icon on any item to add it to your favorites</p>
                   </div>
                     ):(
@@ -107,7 +107,7 @@ function App() {
                   }
 
             
-                  <div className="border-t pt-4 flex justify-between items-center border-gray-300 font-semibold">
+                  <div className="border-t pt-4 flex justify-between items-center border-gray-300 font-medium text-xl">
                     <span>Total bids Amount</span>
                     <span className="text-xl">${totalPrice}</span>
                   </div>
