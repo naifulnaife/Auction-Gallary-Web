@@ -1,12 +1,13 @@
-import React, { useState } from 'react';
+
 import { FaRegHeart,FaHeart } from 'react-icons/fa';
 
-const Auction = ({auction,handleItem,handleTotalPrice}) => {
-  const [isFavorite, setIsFavorite] = useState(false);
+const Auction = ({auction,handleItem,handleTotalPrice,favoriteIds}) => {
+  // const [isFavorite, setIsFavorite] = useState(false);
+  const isFavorite = favoriteIds.includes(auction.id);
   const handleBoth = (auction) => {
     handleItem(auction);
     handleTotalPrice(auction);
-    setIsFavorite(true);
+    
   };
     return (
         

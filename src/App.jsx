@@ -7,14 +7,19 @@ import Favourite from './components/Favourite/Favourite'
 import Footer from './components/Footer/Footer'
 import Navbar from './components/Navbar/Navbar'
 import { FaRegHeart } from 'react-icons/fa';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 function App() {
 
   const [favorite,setFavorite] = useState([]);
   const [totalPrice,setTotalPrice] = useState(0);
+  const [favoriteIds, setFavoriteIds] = useState([]);
 
   const handleItem = (item) =>{
     setFavorite([...favorite,item]);
+    setFavoriteIds([...favoriteIds, item.id]);
+    toast.success(`${item.title} added to favorites! ❤️`);
   }
 
   
@@ -28,13 +33,17 @@ function App() {
     }
     
   }
-  const handleClickRemoveFav=({id,currentBidPrice})=>{
-    handleRemoveFavorite(id,currentBidPrice);
+  const handleClickRemoveFav=({id,currentBidPrice,title})=>{
+    handleRemoveFavorite(id,currentBidPrice,title);
+    
   }
 
-  const handleRemoveFavorite=(id,currentBidPrice)=>{
+  const handleRemoveFavorite=(id,currentBidPrice,title)=>{
     const remainingFavorite = favorite.filter((item)=>item.id !==id);
       setFavorite(remainingFavorite);
+      
+      const updatedIds = favoriteIds.filter((favId) => favId !== id);
+  setFavoriteIds(updatedIds);
 
       const numericPrice = Number(currentBidPrice.replace(/[^0-9.-]+/g, ''));
   
@@ -42,6 +51,8 @@ function App() {
       const updatedTotal = totalPrice - numericPrice;
       setTotalPrice(updatedTotal);
     }
+    toast.info(`${title} removed from favorites ❌`);
+
     
   }
 
@@ -53,7 +64,10 @@ function App() {
       <Navbar></Navbar>
       <Cover></Cover>
       
-      
+      <div>
+      <ToastContainer position="top-center" autoClose={1500} />
+    </div>
+    
       
 
       <div className='pl-20 pt-30 bg-[#DCE5F3]'>
@@ -65,7 +79,7 @@ function App() {
       
         <div className="left-container w-[80%] bg-white p-5
          rounded-lg">
-        <Auctions handleItem={handleItem} handleTotalPrice={handleTotalPrice}></Auctions>
+        <Auctions handleItem={handleItem} handleTotalPrice={handleTotalPrice} favoriteIds={favoriteIds}></Auctions>
       
         </div>
         <div className="right-container w-[20%] bg-white p-5 rounded-lg self-start">
