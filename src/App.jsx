@@ -70,14 +70,13 @@ function App() {
     
 
     
-      
 
-      <div className='pl-20 pt-30 bg-[#DCE5F3]'>
-            <h1 className='text-2xl'>Active Auctions</h1>
+      <div className='pl-20 pt-30 bg-[#EBF0F580]'>
+            <h1 className='text-2xl py-2'>Active Auctions</h1>
             <p>Discover and bid on extraordinary items</p>
         </div>
 
-      <div className='container pl-20 pr-20 pt-5 pb-20 flex gap-5 bg-[#DCE5F3] max-w-full items-start'>
+      <div className='container pl-20 pr-20 pt-5 pb-20 flex gap-5 bg-[#EBF0F580] max-w-full items-start'>
       
         <div className="left-container w-[80%] bg-white p-5
          rounded-lg">
