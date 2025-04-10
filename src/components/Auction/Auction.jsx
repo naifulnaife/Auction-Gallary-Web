@@ -15,7 +15,7 @@ const Auction = ({auction,handleItem,handleTotalPrice,favoriteIds}) => {
             <tr className="border-b last:border-b-0 hover:bg-gray-50 transition border-gray-300">
       <td className="flex items-center gap-4 py-4">
         <img src={auction.image} alt={auction.name} className="w-20 h-20 rounded object-cover" />
-        <span className="text-center text-[#0E2954]">{auction.title}</span>
+        <span className="text-[#0E2954] pb-4">{auction.title}</span>
       </td>
       <td className="px-20 text-center text-[#0E2954]">{auction.currentBidPrice}</td>
       <td className="px-20 text-center text-[#0E2954]">{auction.timeLeft}</td>
