@@ -84,7 +84,7 @@ function App() {
       
         </div>
         <div className="right-container w-[25%] bg-white p-5 rounded-lg self-start">
-            <div className="flex items-center gap-2 mb-4 text-2xl font-medium justify-center text-[#0E2954]">
+            <div className="flex items-center gap-2 mb-3 text-2xl font-medium justify-center text-[#0E2954]">
                     <FaRegHeart /> Favorite Items
                   </div>
                   <hr className="border-t border-gray-300 mb-2 w-full" />
