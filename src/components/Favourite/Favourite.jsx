@@ -11,7 +11,7 @@ const Favourite = ({item,index,handleClickRemoveFav}) => {
             {index !== 0 && (
                 <hr className="border-t border-gray-300 mb-1.75 w-full" />
             )}
-            <div className='relative flex gap-2 p-3'>
+            <div className='relative flex items-center gap-2 p-3'>
                 <div className=' w-20 h-20 flex-shrink-0'>
                     <img className='w-full h-full object-cover rounded' src={item.image} alt="" />
                 </div>
